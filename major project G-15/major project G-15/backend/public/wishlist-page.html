@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wishlist Page</title>
+    <style>
+      .wishlist-item {
+        display: flex;
+        margin: 15px 0;
+        border: 1px solid #ccc;
+        padding: 10px;
+        align-items: center;
+      }
+      .wishlist-item img {
+        width: 100px;
+        height: auto;
+        margin-right: 20px;
+      }
+      .wishlist-details {
+        flex-grow: 1;
+      }
+      .remove-btn {
+        background-color: red;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Your Wishlist</h1>
+    <div id="wishlist-items"></div>
+
+    <script>
+      // Retrieve the wishlist from localStorage
+      const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+      const wishlistContainer = document.getElementById("wishlist-items");
+
+      if (wishlist.length > 0) {
+        wishlist.forEach((item) => {
+          const wishlistItem = document.createElement("div");
+          wishlistItem.classList.add("wishlist-item");
+          wishlistItem.innerHTML = `
+          <img src="${item.image}" alt="${item.title}">
+          <div class="wishlist-details">
+            <h3>${item.title}</h3>
+            <p>${item.author}</p>
+            <p>Category: ${item.category}</p>
+            <p>Rating: ${item.rating} ★</p>
+            <p>Price: Rs. ${item.price}</p>
+          </div>
+          <button class="remove-btn" data-title="${item.title}">Remove</button>
+        `;
+          wishlistContainer.appendChild(wishlistItem);
+        });
+      } else {
+        wishlistContainer.innerHTML = "<p>Your wishlist is empty.</p>";
+      }
+
+      // Add functionality to remove items from the wishlist
+      wishlistContainer.addEventListener("click", function (e) {
+        if (e.target.classList.contains("remove-btn")) {
+          const itemTitle = e.target.dataset.title;
+
+          // Remove the item from the wishlist
+          const updatedWishlist = wishlist.filter(
+            (item) => item.title !== itemTitle
+          );
+          localStorage.setItem("wishlist", JSON.stringify(updatedWishlist));
+
+          // Reload the page to reflect changes
+          location.reload();
+        }
+      });
+    </script>
+  </body>
+</html>

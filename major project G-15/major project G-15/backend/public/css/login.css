@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    background: url("../images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #000000;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+}
+
+.nav {
+    position: fixed;
+    top: 0;
+    background-color: white;
+    min-width: fit-content;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    flex-wrap: nowrap;
+}
+
+.box {
+    min-height: 100%;
+}
+
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.profile-link {
+    background-color: #f95e5e;
+    padding: 10px;
+    margin: 0 10px;
+    width: 80px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.7s;
+}
+
+.profile-link:hover {
+    background-color: rgb(155, 152, 215);
+}
+
+h2 {
+    font-size: 28px;
+    color: #000000;
+    padding: 20px;
+    margin: 0 15px;
+
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+    font-size: 16px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0 15px 0;
+    font-size: 14px;
+}
+
+.forgot-password {
+    color: inherit;
+    text-decoration: underline rgba(255, 255, 255, 0);
+    transition: 300ms;
+    font-size: 14px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f95e5e;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    /* max-height: fit-content; */
+}
+
+.login-btn:hover {
+    background-color: rgb(155, 152, 215);
+    color: #000000;
+}
+
+.create-account {
+    display: block;
+    margin-top: 10px;
+    color: inherit;
+    text-decoration: underline rgba(255, 255, 255, 0);
+    transition: 300ms;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.create-account:hover,
+.forgot-password:hover {
+    text-decoration-color: rgb(0, 0, 0);
+}

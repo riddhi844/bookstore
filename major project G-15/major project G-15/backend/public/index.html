@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home-page</title>
+    <link rel="stylesheet" href="css/style2.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="box">
+        <div class="nav">
+          <div class="Icon">
+            <a href="index.hbs">
+              <img src="images/READIFY.png" class="logo-img" />
+            </a>
+            <div class="search-bar">
+              <input type="text" id="search" placeholder="Search" />
+            </div>
+          </div>
+          <div class="top-elements" id="top-elements">
+            <a href="shop-page.html">
+              <button class="btn-logo" title="Shop">
+                <i class="fa-solid fa-shop"></i>
+              </button>
+            </a>
+            <a href="wishlist-page.html">
+              <button class="btn-logo" title="Wishlist">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </a>
+            <a href="cart-page.html">
+              <button class="btn-logo" title="Cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </button>
+            </a>
+            <a href="orders-page.html">
+              <button class="btn-logo" title="Orders">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </button>
+            </a>
+            <div id="auth-button"></div>
+          </div>
+        </div>
+        <main>
+          <div class="hero">
+            <img src="images/main.jpg" alt="Library" class="hero-image" />
+          </div>
+        </main>
+        <div class="category">
+          <h2 class="h">Genres</h2>
+          <div class="box1-container">
+            <a href="shop-page.html" class="box1">
+              <div class="flip-box-inner">
+                <div class="flip-box-front">Fiction</div>
+                <div class="flip-box-back">Explore Fiction</div>
+              </div>
+            </a>
+            <a href="shop-page.html" class="box1">
+              <div class="flip-box-inner">
+                <div class="flip-box-front">Thriller</div>
+                <div class="flip-box-back">Explore Thriller</div>
+              </div>
+            </a>
+            <a href="shop-page.html" class="box1">
+              <div class="flip-box-inner">
+                <div class="flip-box-front">Tech</div>
+                <div class="flip-box-back">Explore Tech</div>
+              </div>
+            </a>
+            <a href="shop-page.html" class="box1">
+              <div class="flip-box-inner">
+                <div class="flip-box-front">Philosophy</div>
+                <div class="flip-box-back">Explore Philosophy</div>
+              </div>
+            </a>
+            <a href="shop-page.html" class="box1">
+              <div class="flip-box-inner">
+                <div class="flip-box-front">Romance</div>
+                <div class="flip-box-back">Explore Romance</div>
+              </div>
+            </a>
+            <a href="shop-page.html" class="box1">
+              <div class="flip-box-inner">
+                <div class="flip-box-front">Manga</div>
+                <div class="flip-box-back">Explore Manga</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="explore">
+          <a href="shop-page.html">Explore All</a>
+        </div>
+
+        <h1 class="text">New Arrivals</h1>
+        <div class="right-side-data">
+          <button class="arrow left-arrow" id="left-arrow">&#10094;</button>
+          <!-- Left arrow button -->
+          <div class="books-container" id="books-container">
+            <div class="books-preview">
+              <div class="book-img">
+                <a href="login-page.html" link="./login-page.html">
+                  <img src="images/book-img3.jpg" alt="" class="img" />
+                  <div class="wishlist-btn">
+                    <button class="wish-btn">
+                      <i class="fa-regular fa-heart"></i>
+                    </button>
+                  </div>
+                </a>
+                <div class="book-desc">
+                  <p>
+                    <span style="font-weight: bolder">Book</span>- How to stop
+                    worrying and<br />
+                    start living
+                  </p>
+                  <p>By-DALE CARNEGIE</p>
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Buy now</button></a
+                  >
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Add to cart</button></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="books-preview">
+              <div class="book-img">
+                <a href="/buynow-page.html" link="./buynow-page.html"></a>
+                <img src="images/book-img4.jpg" alt="" class="img" />
+                <div class="wishlist-btn">
+                  <button class="wish-btn">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+                <div class="book-desc">
+                  <p>
+                    <span style="font-weight: bolder">Book</span>- The
+                    Interpretation of Dreams
+                  </p>
+                  <p>By-Sigmund Freud (Author)</p>
+                  <p>Rs.-250</p>
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Buy now</button></a
+                  >
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Add to cart</button></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="books-preview">
+              <div class="book-img">
+                <a href="/buynow-page.html" link="./buynow-page.html"></a>
+                <img src="images/book-img5.jpg" alt="" class="img" />
+                <div class="wishlist-btn">
+                  <button class="wish-btn">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+                <div class="book-desc">
+                  <p>
+                    <span style="font-weight: bolder">Book</span>- Miracle Power
+                    For Richer Living
+                  </p>
+                  <p>By-Dr. Joseph Murphy (Author)</p>
+                  <p>Rs.-280</p>
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Buy now</button></a
+                  >
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Add to cart</button></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="books-preview">
+              <div class="book-img">
+                <a href="/buynow-page.html" link="./buynow-page.html"></a>
+                <img src="images/book-img6.jpg" alt="" class="img" />
+                <div class="wishlist-btn">
+                  <button class="wish-btn">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+                <div class="book-desc">
+                  <p>
+                    <span style="font-weight: bolder">Book</span>- Greatest
+                    Works of Edgar Allan Poe <br />
+                    (Deluxe Hardbound Edition)
+                  </p>
+                  <p>By-Edgar Allan Poe (Author)</p>
+                  <p>Rs.-350</p>
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Buy now</button></a
+                  >
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Add to cart</button></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="books-preview">
+              <div class="book-img">
+                <a href="/buynow-page.html" link="./buynow-page.html"></a>
+                <img src="images/book-img7.jpg" alt="" class="img" />
+                <div class="wishlist-btn">
+                  <button class="wish-btn">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+                <div class="book-desc">
+                  <p>
+                    <span style="font-weight: bolder">Book</span>- Ghosts of The
+                    Silent Hills: <br />
+                    Stories based on true hauntings
+                  </p>
+                  <p>By-Anita Krishan (Author)</p>
+                  <p>Rs.-300</p>
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Buy now</button></a
+                  >
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Add to cart</button></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="books-preview">
+              <div class="book-img">
+                <a href="/buynow-page.html" link="./buynow-page.html"></a>
+                <img src="images/book-img8.jpg" alt="" class="img" />
+                <div class="wishlist-btn">
+                  <button class="wish-btn">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+                <div class="book-desc">
+                  <p>
+                    <b>Book</b>- Samsara: Enter the Valley <br />of the Gods
+                  </p>
+                  <p>By-by Saksham Garg (Author)</p>
+                  <p>Rs.-200</p>
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Buy now</button></a
+                  >
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Add to cart</button></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="books-preview">
+              <div class="book-img">
+                <a href="/buynow-page.html" link="./buynow-page.html"></a>
+                <img src="images/book-img9.jpg" alt="" class="img" />
+                <div class="wishlist-btn">
+                  <button class="wish-btn">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+                <div class="book-desc">
+                  <p>
+                    <span style="font-weight: bolder">Book</span>- Through the
+                    Looking-Glass
+                  </p>
+                  <p>By-Lewis Carroll (Author)</p>
+                  <p>Rs.-100</p>
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Buy now</button></a
+                  >
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Add to cart</button></a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="books-preview">
+              <div class="book-img">
+                <a href="/buynow-page.html" link="./buynow-page.html"></a>
+                <img src="images/book-img10.jpg" alt="" class="img" />
+                <div class="wishlist-btn">
+                  <button class="wish-btn">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                </div>
+                <div class="book-desc">
+                  <p>
+                    <span style="font-weight: bolder">Book</span>-The Enchanted
+                    Castle
+                  </p>
+                  <p>By-E. Nesbit (Author)</p>
+                  <p>Rs.-120</p>
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Buy now</button></a
+                  >
+                  <a href="cart-page.html"
+                    ><button class="buy-btn">Add to cart</button></a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="arrow right-arrow" id="right-arrow">&#10095;</button>
+          <!-- Right arrow button -->
+        </div>
+        <button class="arrow right-arrow" id="right-arrow">&#10095;</button>
+      </div>
+    </div>
+    <script src="index.js"></script>
+    <script>
+      document.getElementById("search").addEventListener("input", function () {
+        const query = this.value.toLowerCase();
+
+        // Define elements to search in
+        const books = document.querySelectorAll(".books-preview");
+        const genres = document.querySelectorAll(".box1 .flip-box-front");
+        const genreLinks = document.querySelectorAll(".box1"); // Full genre box
+        const exploreLinks = document.querySelectorAll(".explore");
+
+        // Search in book titles and authors
+        books.forEach((book) => {
+          const title = book
+            .querySelector(".book-desc p")
+            .textContent.toLowerCase();
+          const author = book
+            .querySelector(".book-desc p:nth-child(2)")
+            .textContent.toLowerCase();
+          if (title.includes(query) || author.includes(query)) {
+            book.style.display = "";
+          } else {
+            book.style.display = "none";
+          }
+        });
+
+        // Search in genres
+        genres.forEach((genre, index) => {
+          const genreText = genre.textContent.toLowerCase();
+          if (genreText.includes(query)) {
+            genreLinks[index].style.display = "";
+          } else {
+            genreLinks[index].style.display = "none";
+          }
+        });
+
+        // Show/hide explore links based on query
+        exploreLinks.forEach((link) => {
+          if (query.trim() === "") {
+            link.style.display = "";
+          } else {
+            link.style.display = "none";
+          }
+        });
+      });
+
+      document
+        .getElementById("left-arrow")
+        .addEventListener("click", function () {
+          document.getElementById("books-container").scrollLeft -= 400; // Adjust the value as needed
+        });
+
+      document
+        .getElementById("right-arrow")
+        .addEventListener("click", function () {
+          document.getElementById("books-container").scrollLeft += 400; // Adjust the value as needed
+        });
+
+      document.addEventListener("DOMContentLoaded", function () {
+        const authButton = document.getElementById("auth-button");
+
+        if (document.cookie.includes("loggedIn=true")) {
+          authButton.innerHTML = `<a href="/profile.html">
+                                        <button class="login-btn1" title="Profile">Profile</button>
+                                    </a>`;
+        } else {
+          authButton.innerHTML = `<a href="login-page.html">
+                                        <button class="login-btn1" title="Login">Login</button>
+                                    </a>`;
+        }
+      });
+      document.addEventListener("DOMContentLoaded", function () {
+        const wishlistButtons = document.querySelectorAll(".wish-btn");
+
+        wishlistButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            button.classList.toggle("active");
+
+            const heartIcon = button.querySelector(".fa-heart");
+
+            if (button.classList.contains("active")) {
+              heartIcon.classList.remove("fa-regular");
+              heartIcon.classList.add("fa-solid");
+              console.log("Added to Wishlist");
+            } else {
+              heartIcon.classList.remove("fa-solid");
+              heartIcon.classList.add("fa-regular");
+              console.log("Removed from Wishlist");
+            }
+          });
+        });
+      });
+
+      //for wishlist page
+      // Select all wishlist buttons
+      const wishlistButtons = document.querySelectorAll(".wish-btn");
+
+      // Wishlist array to store liked items
+      let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+      // Add click event listener to each button
+      wishlistButtons.forEach((button) => {
+        button.addEventListener("click", function () {
+          const bookCard = this.closest(".books-preview"); // Get the parent card
+          const bookId = bookCard.dataset.id; // Unique identifier for the book
+
+          // Check if the book is already in the wishlist
+          const isInWishlist = wishlist.find((item) => item.id === bookId);
+
+          if (isInWishlist) {
+            // If it's already in the wishlist, remove it
+            wishlist = wishlist.filter((item) => item.id !== bookId);
+            button.classList.remove("active");
+          } else {
+            // If not in the wishlist, add it
+            const bookDetails = {
+              id: bookId,
+              imgSrc: bookCard.querySelector(".img").src,
+              title: bookCard.querySelector(".book-details p:nth-child(1)")
+                .innerText,
+              author: bookCard.querySelector(".book-details p:nth-child(2)")
+                .innerText,
+              price: bookCard.querySelector(".book-details p:nth-child(3)")
+                .innerText,
+            };
+            wishlist.push(bookDetails);
+            button.classList.add("active");
+          }
+
+          // Save the wishlist to localStorage
+          localStorage.setItem("wishlist", JSON.stringify(wishlist));
+        });
+      });
+
+      // Function to render the wishlist on the wishlist page
+      function renderWishlist() {
+        const wishlistPage = document.querySelector(".wishlist-items");
+        wishlistPage.innerHTML = ""; // Clear the previous content
+
+        // Retrieve wishlist from localStorage
+        const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+        if (wishlist.length === 0) {
+          wishlistPage.innerHTML = "<p>No items in your wishlist!</p>";
+          return;
+        }
+
+        // Dynamically generate wishlist items
+        wishlist.forEach((item) => {
+          const wishlistItem = document.createElement("div");
+          wishlistItem.classList.add("wishlist-preview");
+          wishlistItem.innerHTML = `
+            <div class="book-img">
+                <img src="${item.imgSrc}" alt="${item.title}" class="img" />
+            </div>
+            <div class="book-details">
+                <p><strong>Book:</strong> ${item.title}</p>
+                <p><strong>By:</strong> ${item.author}</p>
+                <p>${item.price}</p>
+            </div>
+        `;
+          wishlistPage.appendChild(wishlistItem);
+        });
+      }
+
+      // Call renderWishlist on page load (for the wishlist page)
+      if (document.querySelector(".wishlist-items")) {
+        renderWishlist();
+      }
+      document
+        .querySelectorAll('.category-filter input[type="click"]')
+        .forEach((click) => click.addEventListener("change", filterBooks));
+      document.querySelectorAll(".genre-box").forEach((box) => {
+        box.addEventListener("click", function () {
+          const category = this.dataset.category;
+          // Redirect to shop page with category parameter
+          window.location.href = `shop-page.html?category=${category}`;
+        });
+      });
+      document.addEventListener("DOMContentLoaded", function () {
+        const urlParams = new URLSearchParams(window.location.search);
+        const category = urlParams.get("category"); // Get category from URL
+
+        if (category) {
+          // Hide books not matching the category
+          const books = document.querySelectorAll(".book");
+          books.forEach((book) => {
+            if (book.dataset.category !== category) {
+              book.style.display = "none"; // Hide unmatched books
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart Page</title>
+  <style>
+    .cart-item {
+      display: flex;
+      margin: 15px 0;
+      border: 1px solid #ccc;
+      padding: 10px;
+      align-items: center;
+    }
+    .cart-item img {
+      width: 100px;
+      height: auto;
+      margin-right: 20px;
+    }
+    .cart-details {
+      flex-grow: 1;
+    }
+    .remove-btn {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Your Cart</h1>
+  <div id="cart-items"></div>
+
+  <script>
+    // Retrieve the cart from localStorage
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const cartContainer = document.getElementById('cart-items');
+
+    if (cart.length > 0) {
+      cart.forEach(item => {
+        const cartItem = document.createElement('div');
+        cartItem.classList.add('cart-item');
+        cartItem.innerHTML = `
+          <img src="${item.image}" alt="${item.title}">
+          <div class="cart-details">
+            <h3>${item.title}</h3>
+            <p>${item.author}</p>
+            <p>Category: ${item.category}</p>
+            <p>Rating: ${item.rating} ★</p>
+            <p>Price: Rs. ${item.price}</p>
+          </div>
+          <button class="remove-btn" data-title="${item.title}">Remove</button>
+        `;
+        cartContainer.appendChild(cartItem);
+      });
+    } else {
+      cartContainer.innerHTML = '<p>Your cart is empty.</p>';
+    }
+
+    // Add functionality to remove items
+    cartContainer.addEventListener('click', function (e) {
+      if (e.target.classList.contains('remove-btn')) {
+        const itemTitle = e.target.dataset.title;
+
+        // Remove the item from the cart
+        const updatedCart = cart.filter(item => item.title !== itemTitle);
+        localStorage.setItem('cart', JSON.stringify(updatedCart));
+
+        // Reload the page to reflect changes
+        location.reload();
+      }
+    });
+  </script>
+</body>
+</html>

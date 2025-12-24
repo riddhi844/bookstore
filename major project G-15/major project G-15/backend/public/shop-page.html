@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop-page</title>
+    <link rel="stylesheet" href="css/style3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+            <div class="nav">
+                <div class="Icon">
+                    <a href="index.html">
+                        <img src="images/READIFY.png" class="logo-img">
+                    </a>
+                    <div class="search-bar">
+                        <input type="text" id="search" placeholder="Search">
+                    </div>
+                </div>
+                <div class="top-elements">
+                    <a href="/shop-page.html">
+                        <button class="btn-logo" title="Shop">
+                            <i class="fa-solid fa-shop"></i>
+                        </button>
+                    </a>
+                    <a href="/wishlist-page.html">
+                        <button class="btn-logo" title="Wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </a>
+                    <a href="/cart-page.html">
+                        <button class="btn-logo" title="Cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </a>
+                    <a href="/orders-page.html">
+                        <button class="btn-logo" title="Orders">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </button>
+                    </a>
+                    <a href="login-page.html">
+                        <button class="btn-logo" title="LOGOUT">
+                            <i class="fa fa-sign-out" aria-hidden="true"></i></i>
+                        </button>
+                    </a>
+                    <a href="/login-page.html">
+                        <button class="login-btn1" title="login">Login</button>
+                    </a>
+                </div>
+            </div>
+
+            <div class="filter-container">
+                <div class="filter-header">
+                    <h3>Filters</h3>
+                    <a href="#" class="clear-btn">Clear</a>
+                </div>
+
+                <div class="price-filter">
+                    <label for="price-range">Price</label>
+                    <div class="price-range">
+                        <input type="number" min="0" max="1200" value="0"
+                            style="width: 80px;height: 30px;padding: 2px;border: 2px solid black; border-radius: 5px;">
+                        -
+                        <input type="number" min="0" max="1200" value="1200"
+                            style="width: 80px;height: 30px;padding: 2px;border: 2px solid black; border-radius: 5px;">
+                    </div>
+                    <input type="range" min="0" max="1200" value="1200" style="width: 100%;">
+                </div>
+
+                <div class="category-filter">
+                    <label>Category</label>
+                    <div>
+                       <input type="checkbox" id="fiction-checkbox" onclick="selectFictionRadio()"> Fiction
+                    </div>
+                    <div>
+                        <input type="checkbox"> Thriller
+                    </div>
+                    <div>
+                        <input type="checkbox"> Tech
+                    </div>
+                    <div>
+                        <input type="checkbox"> Philosophy
+                    </div>
+                    <div>
+                        <input type="checkbox"> Romance
+                    </div>
+                    <div>
+                        <input type="checkbox"> self-help
+                    </div>
+                </div>
+
+                <div class="rating-filter">
+                    <label>Rating</label>
+                    <div>
+                        <input type="radio" name="rating" value="4"> 4 stars or above
+                    </div>
+                    <div>
+                        <input type="radio" name="rating" value="3"> 3 stars or above
+                    </div>
+                    <div>
+                        <input type="radio" name="rating" value="2"> 2 stars or above
+                    </div>
+                    <div>
+                        <input type="radio" name="rating" value="1"> 1 star or above
+                    </div>
+                </div>
+
+                <div class="sort-filter">
+                    <label for="sort">Sort By</label>
+                    <select id="sort"
+                        style="width: 80%;height: 30px;padding: 2px;border: 2px solid black; border-radius: 5px;">
+                        <option value="relevance">Relevance</option>
+                        <option value="price-low-high">Price: Low to High</option>
+                        <option value="price-high-low">Price: High to Low</option>
+                        <option value="rating">Rating</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="right-side-data">
+
+                <div class="books-preview" data-price="150" data-rating="4" data-category="self-help">
+                    <div class="book-img">
+                        <img src="images/book-img3.jpg" alt="" class="img">
+                        <div class="wishlist-btn">
+                            <button class="wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="book-desc">
+                            <p><span style="font-weight: bolder;">Book</span>- How to Stop Worrying and Start Living</p>
+                            <p>By-Dale Carnegie (Author)</p>
+                            <p>Rs.-150</p>
+                            <a href="cart-page.html"><button class="buy-btn">Buy now</button></a>
+                            <a href="cart-page.html"><button class="buy-btn">Add to cart</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="books-preview" data-price="250" data-rating="4" data-category="Philosophy">
+                    <div class="book-img">
+                        <img src="images/book-img4.jpg" alt="" class="img">
+                        <div class="wishlist-btn">
+                            <button class="wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="book-desc">
+                            <p><span style="font-weight: bolder;">Book</span>- The Interpretation of Dreams</p>
+                            <p>By-Sigmund Freud (Author)</p>
+                            <p>Rs.-250</p>
+                            <a href="cart-page.html"><button class="buy-btn">Buy now</button></a>
+                            <a href="cart-page.html"><button class="buy-btn">Add to cart</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="books-preview" data-price="280" data-rating="4" data-category="self-help">
+                    <div class="book-img">
+                        <img src="images/book-img5.jpg" alt="" class="img">
+                        <div class="wishlist-btn">
+                            <button class="wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="book-desc">
+                            <p><span style="font-weight: bolder;">Book</span>- Miracle Power For Richer Living</p>
+                            <p>By-Dr. Joseph Murphy (Author)</p>
+                            <p>Rs.-280</p>
+                            <a href="cart-page.html"><button class="buy-btn">Buy now</button></a>
+                            <a href="cart-page.html"><button class="buy-btn">Add to cart</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="books-preview" data-price="350" data-rating="4" data-category="Thriller">
+                    <div class="book-img">
+                        <img src="images/book-img6.jpg" alt="" class="img">
+                        <div class="wishlist-btn">
+                            <button class="wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="book-desc">
+                            <p><span style="font-weight: bolder;">Book</span>- Greatest Works of Edgar Allan Poe (Deluxe
+                                Hardbound Edition)</p>
+                            <p>By-Edgar Allan Poe (Author)</p>
+                            <p>Rs.-350</p>
+                            <p><span style="text-decoration:line-through">Rs.-350</span></p>
+                            <a href="cart-page.html"><button class="buy-btn">Buy now</button></a>
+                            <a href="cart-page.html"><button class="buy-btn">Add to cart</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="books-preview" data-price="300" data-rating="4" data-category="Thriller">
+                    <div class="book-img">
+                        <img src="images/book-img7.jpg" alt="" class="img">
+                        <div class="wishlist-btn">
+                            <button class="wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="book-desc">
+                            <p><span style="font-weight: bolder;">Book</span>- Ghosts of The Silent Hills: Stories based
+                                on true hauntings</p>
+                            <p>By-Anita Krishan (Author)</p>
+                            <p>Rs.-300</p>
+                            <a href="cart-page.html"><button class="buy-btn">Buy now</button></a>
+                            <a href="cart-page.html"><button class="buy-btn">Add to cart</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="books-preview" data-price="200" data-rating="2" data-category="self-help">
+                    <div class="book-img">
+                        <img src="images/book-img8.jpg" alt="" class="img">
+                        <div class="wishlist-btn">
+                            <button class="wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="book-desc">
+                            <p><span style="font-weight: bolder;">Book</span>- Samsara: Enter the Valley of the Gods</p>
+                            <p>By-by Saksham Garg (Author)</p>
+                            <p>Rs.-200</p>
+                            <a href="cart-page.html"><button class="buy-btn">Buy now</button></a>
+                            <a href="cart-page.html"><button class="buy-btn">Add to cart</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="books-preview" data-price="100" data-rating="4" data-category="Romance">
+                    <div class="book-img">
+                        <img src="images/book-img9.jpg" alt="" class="img">
+                        <div class="wishlist-btn">
+                            <button class="wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="book-desc">
+                            <p><span style="font-weight: bolder;">Book</span>- Through the Looking-Glass</p>
+                            <p>By-Lewis Carroll (Author)</p>
+                            <p>Rs.-100</p>
+                            <a href="cart-page.html"><button class="buy-btn">Buy now</button></a>
+                            <a href="cart-page.html"><button class="buy-btn">Add to cart</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="books-preview" data-price="120" data-rating="3" data-category="Fiction">
+                    <div class="book-img">
+                        <img src="images/book-img10.jpg" alt="" class="img">
+                        <div class="wishlist-btn">
+                            <button class="wish-btn"><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="book-desc">
+                            <p><span style="font-weight: bolder;">Book</span>-The Enchanted Castle</p>
+                            <p>By-E. Nesbit (Author)</p>
+                            <p>Rs.-120</p>
+                            <a href="cart-page.html"><button class="buy-btn">Buy now</button></a>
+                            <a href="cart-page.html"><button class="buy-btn">Add to cart</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- <div class="pagination_section">
+                    <a href="#" title="Page-1">
+                        1
+                    </a>
+                    <a href="#" title="Page-2">
+                        2
+                    </a>
+                    <a href="#" title="page-3">
+                        3
+                    </a>
+                </div> -->
+            </div>
+        </div>
+    </div>
+    <script>
+
+    //     document.getElementById('search').addEventListener('input', function () {
+    //         const query = this.value.toLowerCase();
+    //         const books = document.querySelectorAll('.books-preview');
+
+    //         books.forEach(book => {
+    //             const title = book.querySelector('.book-desc p').textContent.toLowerCase();
+    //             if (title.includes(query)) {
+    //                 book.style.display = '';
+    //             } else {
+    //                 book.style.display = 'none';
+    //             }
+    //         });
+    //     });
+
+    //     document.addEventListener('DOMContentLoaded', function () {
+
+    //         document.querySelector('.clear-btn').addEventListener('click', clearFilters);
+    //         document.querySelectorAll('.price-filter input').forEach(input => input.addEventListener('input', filterBooks));
+    //         document.querySelectorAll('.category-filter input[type="checkbox"]').forEach(checkbox => checkbox.addEventListener('change', filterBooks));
+    //         document.querySelectorAll('.rating-filter input[type="radio"]').forEach(radio => radio.addEventListener('change', filterBooks));
+    //         document.getElementById('sort').addEventListener('change', filterBooks);
+
+    //         filterBooks();
+
+    //         function clearFilters(event) {
+    //             event.preventDefault();
+
+    //             document.querySelectorAll('.category-filter input[type="checkbox"]').forEach(checkbox => checkbox.checked = false);
+
+    //             document.querySelectorAll('.rating-filter input[type="radio"]').forEach(radio => radio.checked = false);
+    //             document.querySelector('.rating-filter input[value="1"]').checked = true;
+
+    //             document.querySelector('.price-range input[type="number"]:first-child').value = 0;
+    //             document.querySelector('.price-range input[type="number"]:last-child').value = 1200;
+    //             document.querySelector('.price-filter input[type="range"]').value = 1200;
+
+    //             document.getElementById('sort').selectedIndex = 0;
+
+    //             filterBooks();
+    //         }
+
+    //         function filterBooks() {
+    //             const query = document.getElementById('search').value.toLowerCase();
+    //             const minPrice = parseInt(document.querySelector('.price-range input[type="number"]:first-child').value);
+    //             const maxPrice = parseInt(document.querySelector('.price-range input[type="number"]:last-child').value);
+    //             const selectedCategories = Array.from(document.querySelectorAll('.category-filter input[type="checkbox"]:checked')).map(checkbox => checkbox.nextSibling.textContent.trim().toLowerCase());
+    //             const selectedRating = parseInt(document.querySelector('.rating-filter input[type="radio"]:checked').value);
+    //             const sortOption = document.getElementById('sort').value;
+
+    //             const books = Array.from(document.querySelectorAll('.books-preview'));
+
+    //             books.forEach(book => {
+    //                 const title = book.querySelector('.book-desc p:first-child').textContent.toLowerCase();
+    //                 const price = parseInt(book.dataset.price);
+    //                 const rating = parseInt(book.dataset.rating);
+    //                 const category = book.dataset.category.toLowerCase();
+
+    //                 const matchesSearch = title.includes(query);
+    //                 const matchesPrice = price >= minPrice && price <= maxPrice;
+    //                 const matchesCategory = selectedCategories.length === 0 || selectedCategories.includes(category);
+    //                 const matchesRating = rating >= selectedRating;
+
+    //                 if (matchesSearch && matchesPrice && matchesCategory && matchesRating) {
+    //                     book.style.display = '';
+    //                 } else {
+    //                     book.style.display = 'none';
+    //                 }
+    //             });
+
+    //             sortBooks(books, sortOption);
+    //         }
+
+    //         function sortBooks(books, sortOption) {
+    //             const container = document.querySelector('.right-side-data');
+    //             const sortedBooks = books.slice().sort((a, b) => {
+    //                 const priceA = parseInt(a.dataset.price);
+    //                 const priceB = parseInt(b.dataset.price);
+    //                 const ratingA = parseInt(a.dataset.rating);
+    //                 const ratingB = parseInt(b.dataset.rating);
+
+    //                 if (sortOption === 'price-low-high') {
+    //                     return priceA - priceB;
+    //                 } else if (sortOption === 'price-high-low') {
+    //                     return priceB - priceA;
+    //                 } else if (sortOption === 'rating') {
+    //                     return ratingB - ratingA;
+    //                 } else {
+    //                     return 0;
+    //                 }
+    //             });
+    //             sortedBooks.forEach(book => container.appendChild(book));
+    //         }
+
+    //     });
+    //     document.addEventListener('DOMContentLoaded', function () {
+    //         const wishlistButtons = document.querySelectorAll('.wish-btn');
+
+    //         wishlistButtons.forEach(button => {
+    //             button.addEventListener('click', function () {
+    //                 button.classList.toggle('active');
+
+    //                 const heartIcon = button.querySelector('.fa-heart');
+
+    //                 if (button.classList.contains('active')) {
+    //                     heartIcon.classList.remove('fa-regular');
+    //                     heartIcon.classList.add('fa-solid');
+    //                     console.log('Added to Wishlist');
+    //                 } else {
+    //                     heartIcon.classList.remove('fa-solid');
+    //                     heartIcon.classList.add('fa-regular');
+    //                     console.log('Removed from Wishlist');
+    //                 }
+    //             });
+    //         });
+    //     });
+
+    //      function selectFictionRadio() {
+    //     // Redirect to shop page when clicked
+    //     window.location.href = '/shop-page.html?category=fiction';
+    // }
+
+    //     // Run the script when the DOM is fully loaded
+    // document.addEventListener('DOMContentLoaded', function () {
+    //     // Check if 'category' URL parameter is 'fiction'
+    //     const urlParams = new URLSearchParams(window.location.search);
+    //     if (urlParams.get('category') === 'fiction') {
+    //         // Select the Fiction radio button
+    //         document.querySelector('input[name="rating"][value="4"]').checked = true;
+    //         console.log('Fiction category is selected');
+    //     }
+    // });
+    document.addEventListener('DOMContentLoaded', function () {
+    // Search Functionality
+    document.getElementById('search').addEventListener('input', function () {
+        const query = this.value.toLowerCase();
+        const books = document.querySelectorAll('.books-preview');
+
+        books.forEach(book => {
+            const title = book.querySelector('.book-desc p').textContent.toLowerCase();
+            if (title.includes(query)) {
+                book.style.display = '';
+            } else {
+                book.style.display = 'none';
+            }
+        });
+    });
+
+    // Filtering and Sorting Initialization
+    document.querySelector('.clear-btn').addEventListener('click', clearFilters);
+    document.querySelectorAll('.price-filter input').forEach(input => input.addEventListener('input', filterBooks));
+    document.querySelectorAll('.category-filter input[type="checkbox"]').forEach(checkbox => checkbox.addEventListener('change', filterBooks));
+    document.querySelectorAll('.rating-filter input[type="radio"]').forEach(radio => radio.addEventListener('change', filterBooks));
+    document.getElementById('sort').addEventListener('change', filterBooks);
+
+    // Clear all filters
+    function clearFilters(event) {
+        event.preventDefault();
+
+        document.querySelectorAll('.category-filter input[type="checkbox"]').forEach(checkbox => checkbox.checked = false);
+        document.querySelectorAll('.rating-filter input[type="radio"]').forEach(radio => radio.checked = false);
+        document.querySelector('.rating-filter input[value="1"]').checked = true;
+
+        document.querySelector('.price-range input[type="number"]:first-child').value = 0;
+        document.querySelector('.price-range input[type="number"]:last-child').value = 1200;
+        document.querySelector('.price-filter input[type="range"]').value = 1200;
+
+        document.getElementById('sort').selectedIndex = 0;
+
+        filterBooks();
+    }
+
+    // Filter Books Based on Inputs
+    function filterBooks() {
+        const query = document.getElementById('search').value.toLowerCase();
+        const minPrice = parseInt(document.querySelector('.price-range input[type="number"]:first-child').value);
+        const maxPrice = parseInt(document.querySelector('.price-range input[type="number"]:last-child').value);
+        const selectedCategories = Array.from(document.querySelectorAll('.category-filter input[type="checkbox"]:checked')).map(checkbox => checkbox.nextSibling.textContent.trim().toLowerCase());
+        const selectedRating = parseInt(document.querySelector('.rating-filter input[type="radio"]:checked').value);
+        const sortOption = document.getElementById('sort').value;
+
+        const books = Array.from(document.querySelectorAll('.books-preview'));
+
+        books.forEach(book => {
+            const title = book.querySelector('.book-desc p:first-child').textContent.toLowerCase();
+            const price = parseInt(book.dataset.price);
+            const rating = parseInt(book.dataset.rating);
+            const category = book.dataset.category.toLowerCase();
+
+            const matchesSearch = title.includes(query);
+            const matchesPrice = price >= minPrice && price <= maxPrice;
+            const matchesCategory = selectedCategories.length === 0 || selectedCategories.includes(category);
+            const matchesRating = rating >= selectedRating;
+
+            if (matchesSearch && matchesPrice && matchesCategory && matchesRating) {
+                book.style.display = '';
+            } else {
+                book.style.display = 'none';
+            }
+        });
+
+        sortBooks(books, sortOption);
+    }
+
+    // Sorting Functionality
+    function sortBooks(books, sortOption) {
+        const container = document.querySelector('.right-side-data');
+        const sortedBooks = books.slice().sort((a, b) => {
+            const priceA = parseInt(a.dataset.price);
+            const priceB = parseInt(b.dataset.price);
+            const ratingA = parseInt(a.dataset.rating);
+            const ratingB = parseInt(b.dataset.rating);
+
+            if (sortOption === 'price-low-high') {
+                return priceA - priceB;
+            } else if (sortOption === 'price-high-low') {
+                return priceB - priceA;
+            } else if (sortOption === 'rating') {
+                return ratingB - ratingA;
+            } else {
+                return 0;
+            }
+        });
+        sortedBooks.forEach(book => container.appendChild(book));
+    }
+
+    // Wishlist Toggle Functionality
+    const wishlistButtons = document.querySelectorAll('.wish-btn');
+
+    wishlistButtons.forEach(button => {
+        button.addEventListener('click', function () {
+            button.classList.toggle('active');
+
+            const heartIcon = button.querySelector('.fa-heart');
+
+            if (button.classList.contains('active')) {
+                heartIcon.classList.remove('fa-regular');
+                heartIcon.classList.add('fa-solid');
+                console.log('Added to Wishlist');
+            } else {
+                heartIcon.classList.remove('fa-solid');
+                heartIcon.classList.add('fa-regular');
+                console.log('Removed from Wishlist');
+            }
+        });
+    });
+
+    // Redirect to "Fiction" Category Based on URL Parameter
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('category') === 'fiction') {
+        document.querySelector('input[name="rating"][value="4"]').checked = true;
+        console.log('Fiction category is selected');
+    }
+});
+
+ document.addEventListener('DOMContentLoaded', function () {
+        const urlParams = new URLSearchParams(window.location.search);
+        const category = urlParams.get('category');
+
+        if (category) {
+            const books = document.querySelectorAll('.books-preview');
+            books.forEach(book => {
+                if (book.dataset.category.toLowerCase() === category.toLowerCase()) {
+                    book.style.display = '';
+                } else {
+                    book.style.display = 'none';
+                }
+            });
+
+            // Optionally, update the UI to show the selected category as active
+            const activeCategory = document.querySelector(`.category-filter input[value="${category}"]`);
+            if (activeCategory) {
+                activeCategory.checked = true;
+            }
+        }
+    });
+
+    </script>
+</body>
+
+</html>
